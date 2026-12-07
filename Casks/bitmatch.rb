@@ -1,6 +1,6 @@
 cask "bitmatch" do
-  version "0.2.16"
-  sha256 "3f8d5779e31fbaffc279e5a014b5e04ec5ba78bdf85bac9fcf3fdce6265a2f95"
+  version "0.2.17"
+  sha256 "670148a1fc6902673516e31bcf5f79339f4305ebfa2200e04ba7dfe511382263"
 
   url "https://github.com/BitmatchApp/Bitmatch/releases/download/v#{version}/BitMatch-#{version}.dmg"
   name "BitMatch"
